@@ -1,51 +1,37 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
-    <loc>https://kentainers.co.ke/index.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://kentainer.co.ke/</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/shop.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
+    <loc>https://kentainer.co.ke/shop</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/about-us.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://kentainer.co.ke/about-us</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/plumbers-hub.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://kentainer.co.ke/plumbers-hub</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/find-a-distributor.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://kentainer.co.ke/find-a-distributor</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/request-a-quote.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://kentainer.co.ke/request-a-quote</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/news-media.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://kentainer.co.ke/news-media</loc>
   </url>
+
   <url>
-    <loc>https://kentainers.co.ke/contact-us.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://kentainer.co.ke/contact-us</loc>
   </url>
+
 </urlset>
